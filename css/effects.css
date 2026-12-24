@@ -1,0 +1,12 @@
+html{scroll-behavior:smooth}
+header.sticky{transition:box-shadow .3s}header.kk-scrolled{box-shadow:0 10px 30px -18px rgba(0,0,0,.55)}
+.kk-hero{box-shadow:0 40px 70px -30px rgba(0,0,0,.7);transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out}
+.kk-card{transition:transform .35s,box-shadow .35s,background-color .2s,border-color .2s}
+a[class*="rounded-full"],button{transition:transform .2s,box-shadow .2s,background-color .2s,border-color .2s}
+a[class*="rounded-full"]:active,button:active{transform:scale(.97)}
+@media(hover:hover){.kk-card:hover{transform:translateY(-6px);box-shadow:0 24px 40px -24px rgba(11,48,29,.45)}a[class*="rounded-full"]:hover,button:hover{transform:translateY(-2px);box-shadow:0 12px 22px -12px rgba(0,0,0,.45)}}
+.kk-in{animation:kk-up .8s cubic-bezier(.2,.7,.2,1) backwards}
+@keyframes kk-up{from{opacity:0;transform:translateY(28px)}}
+.kk-wait{opacity:0}
+.kk-bad{outline:2px solid #BA1A1A}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.kk-hero{transform:none}}
